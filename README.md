@@ -16,7 +16,7 @@ A Java console application for managing students and their courses using object-
 ## Technologies
 
 - Java
-- Object-Oriented Programming (OOP)
+- Object-Oriented Programming (OOP )
 - IntelliJ IDEA
 
 ## Project Structure
